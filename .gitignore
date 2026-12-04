@@ -1,0 +1,36 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+.env
+.coverage
+htmlcov/
+.DS_Store
+tmp/
+node_modules/
+.next/
+.next-live/
+.next-live-prod/
+*.tsbuildinfo
+playwright-report/
+test-results/
+.env.local
+.env.production
+secrets/
+backups/
+*.backup.enc
+
+# benchmark datasets (see data/README.md)
+data/raw/
+data/processed/
+.venv-win/
+CLAUDE.md
+.next-demo/
+.hypothesis/
+
+# Private environment variants; publish templates only.
+.env.*
+!.env.example
+!.env.*.example
